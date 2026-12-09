@@ -1,7 +1,7 @@
 {
  "app": {
-  "version": "1.2.6",
-  "notes": "New song lobby before every song; lane tilt and width per device; note sounds toggle; bigger hit effects; Gem Pop pops m",
+  "version": "1.2.7",
+  "notes": "",
   "android": "https://github.com/kasualty21/encore-packs/releases/download/app/Encore.apk",
   "windows": "https://github.com/kasualty21/encore-packs/releases/download/app/Encore-Windows.exe",
   "force": true
