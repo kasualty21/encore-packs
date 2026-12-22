@@ -7,7 +7,7 @@
    "desc": "The base pack: needed to play. Six songs to start with, from Starlight Encore to Neon Duet.",
    "required": true,
    "order": 0,
-   "rev": "2e35f1c71d6d",
+   "rev": "83c228c4c20f",
    "qualities": [
     "std",
     "hq"
@@ -25,9 +25,9 @@
     "Every Little Light",
     "Neon Duet♪"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/opening/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/opening/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/opening-files/",
-   "manifestSha256": "600d554ef6f1329af6a517765ebd847a7783f79f83342a44c39512462a9e7e54"
+   "manifestSha256": "d759637562a641d3d255e8dcf58ce8ae0819884d500d0593b10efad54e7a4af9"
   },
   {
    "id": "main",
@@ -35,7 +35,7 @@
    "desc": "6 songs: Chromatic Meltdown, Sugar Rush☆Live!, Tidal Geometry, Pass the Spotlight, Gravity Can Wait, Velvet Alibi.",
    "required": false,
    "order": 1,
-   "rev": "558a4ae29ad4",
+   "rev": "71666d665add",
    "qualities": [
     "std",
     "hq"
@@ -53,9 +53,9 @@
     "Gravity Can Wait",
     "Velvet Alibi"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/main/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/main/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/main-files/",
-   "manifestSha256": "faae2d072a4ddc34f65349c6bd74ece1a55fc240588bf34414c0fe82cba25839"
+   "manifestSha256": "40a6591dc936ba6e0909383d4a34b1d9d2e298b434fe29c3dfa23ba75f9b613b"
   },
   {
    "id": "neon",
@@ -63,7 +63,7 @@
    "desc": "6 songs: Open Circuit, Honeycomb Café, Let It Be Beautiful, Obsidian Current, Two Colors, One Sky, Voltage Heart.",
    "required": false,
    "order": 2,
-   "rev": "2b2aeeea8e19",
+   "rev": "a5ddd3349a88",
    "qualities": [
     "std",
     "hq"
@@ -81,9 +81,9 @@
     "Two Colors, One Sky",
     "Voltage Heart"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/neon/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/neon/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/neon-files/",
-   "manifestSha256": "191990dff8c4331e5c52d8ec0b7ba7213c61574b0d83d39e5305fa30c83c8bc4"
+   "manifestSha256": "6052a12b92596a91f4591b76147dbabd4f0e891605870d2fbbd5b783a16e0061"
   },
   {
    "id": "daybreak",
@@ -91,7 +91,7 @@
    "desc": "7 songs: Prismatic Overdrive, Morning on the Sill, Midnight Signature, Pixel Mischief, Pocketful of Sunrise, Out of Frame, Break The Horizon.",
    "required": false,
    "order": 3,
-   "rev": "7b32e8fa46d5",
+   "rev": "cedb93dbfb5f",
    "qualities": [
     "std",
     "hq"
@@ -110,9 +110,9 @@
     "Out of Frame",
     "Break The Horizon"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/daybreak/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/daybreak/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/daybreak-files/",
-   "manifestSha256": "7cb4d04fadf1ffd8afa2193c50c627956f93af24460a3444540b5802b111ee70"
+   "manifestSha256": "08cd3d1ca4f43405cb210f01f6719f1f06152d3572e50f33d8575e613cc6e38b"
   },
   {
    "id": "golden",
@@ -120,7 +120,7 @@
    "desc": "6 songs: Impulse Ticket, A Little Less Careful, After-School Replay, Tomorrow, Same Place, When the Lights Turn Gold, Paper Crown Parade.",
    "required": false,
    "order": 4,
-   "rev": "e4917495d03e",
+   "rev": "5bb2ec21c634",
    "qualities": [
     "std",
     "hq"
@@ -138,9 +138,9 @@
     "When the Lights Turn Gold",
     "Paper Crown Parade"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/golden/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/golden/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/golden-files/",
-   "manifestSha256": "14433d7d68351129b08143f5643eb88dfd2dcc5ae03bddf9c4ab293a0d19cd2c"
+   "manifestSha256": "a516806212121d4c469de0a8278b821d380f5448235dfb8caca180318181430c"
   },
   {
    "id": "encore",
@@ -148,7 +148,7 @@
    "desc": "6 songs: Under My Spell, Headwind Runner, Wrong Answer, Right Feeling, Summer, Unsent, Save Point, Afterimage Arcade.",
    "required": false,
    "order": 5,
-   "rev": "19c27ee68b48",
+   "rev": "f47e1d1caac8",
    "qualities": [
     "std",
     "hq"
@@ -166,9 +166,9 @@
     "Save Point",
     "Afterimage Arcade"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/encore/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/encore/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/encore-files/",
-   "manifestSha256": "674e8dd67e15aeee472f120d84b129cf00ab934f1216d56467ece1fd43a9a24d"
+   "manifestSha256": "cbf193c215947a7465166c2f6cd824b5c3ebd463cab422b90f241043fa2d0c9e"
   },
   {
    "id": "velocity",
@@ -176,7 +176,7 @@
    "desc": "6 songs: Starfall Drift, Gin No Nami, Aozora Hyperdrive, Neon Slipstream, Sakura Overdrive, Kirameki Hypersonic.",
    "required": false,
    "order": 6,
-   "rev": "db9755283801",
+   "rev": "025df1b79d9e",
    "qualities": [
     "std",
     "hq"
@@ -194,9 +194,9 @@
     "Sakura Overdrive",
     "Kirameki Hypersonic"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/velocity/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/velocity/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/velocity-files/",
-   "manifestSha256": "53c92cb80250ff7a6a88ed0dba78e8322428cf460b7c417a24a9630b974ebe74"
+   "manifestSha256": "0dc57ca2f11246489fedd20af154f85a0d815d1f7ef2d1911bfe6a38398711d0"
   },
   {
    "id": "zenith",
@@ -204,7 +204,7 @@
    "desc": "10 new songs: Hoshikuzu Carnival, Crimson Verdict, Final Phase: Zenith, Slap Circuit, Floor Protocol, Garasu no Ame, Senbon Kagura, Glass Requiem, Midnight Apex, Bulkkot Runway.",
    "required": false,
    "order": 7,
-   "rev": "a521ea68ea0d",
+   "rev": "ec27985db0c4",
    "qualities": [
     "std",
     "hq"
@@ -226,9 +226,9 @@
     "Midnight Apex",
     "Bulkkot Runway"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/zenith/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/zenith/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/zenith-files/",
-   "manifestSha256": "fd72c8da004f7a12ad9e4bb8ae568cb3b56b71e23e041c6bc00065b611f9fbd5"
+   "manifestSha256": "71bcb3bdcfa183a2ba13cc008a6c49f9708e49b32147d13acc553d43dcbeb3e8"
   },
   {
    "id": "afterglow",
@@ -236,7 +236,7 @@
    "desc": "7 new songs: Kurogane Pulse, Mandala Engine, Ryuusei Overclock, Tessellate, Yueguang Xinhao, Static Bloom, Candy Satellite.",
    "required": false,
    "order": 8,
-   "rev": "e83724fd9d0e",
+   "rev": "17e485bfe685",
    "qualities": [
     "std",
     "hq"
@@ -255,9 +255,9 @@
     "Static Bloom",
     "Candy Satellite"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/afterglow/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/afterglow/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/afterglow-files/",
-   "manifestSha256": "bbca9eeaf6f86d26f3b1caeaaf8f9c9d4cd06c737049635d598da69f700a57df"
+   "manifestSha256": "19c55bb35a3c55cdc36680917d66d846a9fb9815279c88cc7fa7d1adc6e9c575"
   },
   {
    "id": "prism",
@@ -265,7 +265,7 @@
    "desc": "8 new songs: Glasshouse Rain, Hyakka Ryouran, Pipipi Antenna, Mirror Ball Telephone, Kintsugi Cartridge, Hanabi no Ato, Byeolbit Relay, Fiddle Ignition.",
    "required": false,
    "order": 9,
-   "rev": "72602d270dfe",
+   "rev": "f54fe848e9fb",
    "qualities": [
     "std",
     "hq"
@@ -285,26 +285,26 @@
     "Byeolbit Relay",
     "Fiddle Ignition"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/prism/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/prism/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/prism-files/",
-   "manifestSha256": "bccb48f65a5f6af11cb01ed858d6094437fd2140fa0c09db6d48d6b0a2985ca5"
+   "manifestSha256": "0787897ebde935a6f3fec15af2c672bd3199e39804e1bec70b4e799f0de589d8"
   },
   {
    "id": "aurora",
    "name": "Aurora",
-   "desc": "7 new songs: Raimei Dash, Yakou Ressha, Kakkowarui Hero, Tegami no Tsuzuki, Tantei Jikan, Kaijuu Keihou, Zanki Zero.",
+   "desc": "8 new songs: Raimei Dash, Yakou Ressha, Kakkowarui Hero, Tegami no Tsuzuki, Tantei Jikan, Kaijuu Keihou, Zanki Zero, Mirai Reboot.",
    "required": false,
    "order": 10,
-   "rev": "0c44130f3b44",
+   "rev": "edae943a8ccc",
    "qualities": [
     "std",
     "hq"
    ],
    "sizes": {
-    "std": 14992012,
-    "hq": 30355038
+    "std": 17040361,
+    "hq": 34336370
    },
-   "count": 7,
+   "count": 8,
    "titles": [
     "Raimei Dash",
     "Yakou Ressha",
@@ -312,16 +312,17 @@
     "Tegami no Tsuzuki",
     "Tantei Jikan",
     "Kaijuu Keihou",
-    "Zanki Zero"
+    "Zanki Zero",
+    "Mirai Reboot"
    ],
-   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/2c547da015bf2b6e968163f14539538dcbdb2318/packs/aurora/manifest.json",
+   "manifest": "https://raw.githubusercontent.com/kasualty21/encore-packs/e4c912e74cc7062ca3ecfb7c03a8f60a307ad82d/packs/aurora/manifest.json",
    "base": "https://github.com/kasualty21/encore-packs/releases/download/aurora-files/",
-   "manifestSha256": "0711bb136d9175b224bf06a642a3b9eb4ff1f9890b57fda64659e5fa643a71db"
+   "manifestSha256": "042ff1364b99b62e965fcc189ca93862a1479bc57f9ef4cd6cecd295ebce7194"
   }
  ],
- "updated": "2026-11-28T05:27:12.148Z",
+ "updated": "2026-12-22T05:35:41.097Z",
  "sig": {
   "alg": "ES256",
-  "sig": "HNcUuuJkak9+igz/VPQ+7Rh1sovELB8RAJ5W5Rc7x1v2/+NqyapJv/C33TQwR6G4HjtiDTm84D52iQTkMkVBhA=="
+  "sig": "JoJtLcuyoJ4qAS5EZCWFXXvEZbT+IGbiinR8qESHJp6RuTF7f2gkQqXxGECVIa5fC+yPnQmf6zUpEm92hMuujw=="
  }
 }
